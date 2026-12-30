@@ -1,16 +1,39 @@
-## Hi there 👋
+<h1 align="center">👋 Hey, I'm Muhammad Mahdi</h1>
 
-<!--
-**ItzMuicro/ItzMuicro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+  💻 Beginner Developer | 🚀 Future Software Engineer
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Learning+%26+Building+Every+Day;Turning+Ideas+Into+Code" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+## 👨‍💻 About Me
+
+- 🎓 Student based in Yaren
+- 💻 Passionate about programming and technology
+- 🌱 Always learning and improving my development skills
+- 🚀 Interested in building creative and practical projects
+- 🎯 Working towards becoming a professional software developer
+
+---
+
+## ⚡ Languages & Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,lua,html,css,php,mysql&theme=dark" />
+</p>
+
+---
+
+## 🛠️ What I Work With
+
+- 🐍 Python
+- 🟨 JavaScript
+- 🌙 Lua
+- 🌐 HTML & CSS
+- 🐘 PHP
+- 🗄️ SQL & MySQL
+
+**Always coding, always learning!**
