@@ -29,6 +29,35 @@
 
 ## 🛠️ What I Work With
 
+---
+
+## 🔐 Cybersecurity & Ethical Hacking
+
+- 🛡️ Cybersecurity Fundamentals
+- 🐧 Kali Linux
+- 🔍 Penetration Testing
+- 🌐 Network Security
+- 🧪 Vulnerability Assessment
+- 🔒 Web Application Security
+- ⚙️ Linux & System Administration
+
+**Interested in Ethical Hacking, Security Research & Protecting Systems.**
+
+---
+
+## 🧰 Tools & Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,bash,python,js,lua,php,mysql,html,css,git&theme=dark" />
+</p>
+
+---
+
+<p align="center">
+  <b>🔐 Learn Security | 💻 Build Projects | 🚀 Keep Growing</b>
+</p>
+
+
 - 🐍 Python
 - 🟨 JavaScript
 - 🌙 Lua
